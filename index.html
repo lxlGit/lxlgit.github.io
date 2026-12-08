@@ -294,6 +294,24 @@
     }
   </style>
 </head>
+  
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+  Paddle.Initialize({
+    token: 'live_bac046d404b27340f4c0b7788a7'
+  });
+
+  function openCheckout() {
+    Paddle.Checkout.open({
+      items: [
+        {
+          priceId: 'pri_01m97yeavsxtjh4x4n6a3tee91',
+          quantity: 1
+        }
+      ]
+    });
+  }
+</script>
 <body>
   <header>
     <div class="container nav-wrap">
@@ -320,7 +338,7 @@
           Ledgerly is a lightweight, browser-based expense ledger built for freelancers, independent contractors, and gig workers. Track deductions, attach receipt notes, and export tax-ready CSV or print reports—all stored locally on your device.
         </p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#pricing">Buy Now — $9.99 One-Time</a>
+          <a class="btn btn-primary" href="#pricing" onclick="openCheckout()">Buy Now — $9.99 One-Time</a>
           <a class="btn btn-secondary" href="#features">See How It Works</a>
         </div>
         <div class="micro-note">
